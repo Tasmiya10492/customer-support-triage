@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Support Dashboard</title>
+    <link rel="stylesheet" href="/dashboard/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div>
+            <h1>Support Desk</h1>
+            <p>AI-powered ticket triage and review</p>
+        </div>
+
+        <div class="topbar-actions">
+            <p id="userInfo" class="user-info" hidden></p>
+            <button id="logoutButton" class="secondary" hidden>
+                Logout
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="login-panel panel" id="loginPanel">
+            <h2>Login to Support Desk</h2>
+            <p>Sign in with your assigned username and password.</p>
+
+            <form id="loginForm">
+                <label for="username">Username</label>
+                <input
+                    id="username"
+                    type="text"
+                    required
+                    placeholder="Example: AGENT002"
+                    autocomplete="username"
+                >
+
+                <label for="password">Password</label>
+                <input
+                    id="password"
+                    type="password"
+                    required
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                >
+
+                <button type="submit">Login</button>
+            </form>
+
+            <p id="loginMessage" class="message"></p>
+        </section>
+
+        <section id="dashboard" hidden>
+            <div class="summary-grid">
+                <article class="summary-card">
+                    <span>Total tickets</span>
+                    <strong id="totalTickets">0</strong>
+                </article>
+
+                <article class="summary-card">
+                    <span>High urgency</span>
+                    <strong id="highUrgency">0</strong>
+                </article>
+
+                <article class="summary-card">
+                    <span>Pending approvals</span>
+                    <strong id="pendingApprovals">0</strong>
+                </article>
+            </div>
+
+            <div class="workspace">
+                <section class="panel ticket-panel">
+                    <div class="section-heading">
+                        <h2>Ticket Queue</h2>
+                        <button id="refreshButton" class="secondary">
+                            Refresh
+                        </button>
+                    </div>
+
+                    <div id="ticketList" class="ticket-list"></div>
+                </section>
+
+                <section class="panel detail-panel">
+                    <h2>Ticket Details</h2>
+                    <div id="ticketDetails">
+                        <p class="muted">Select a ticket to view its details.</p>
+                    </div>
+                </section>
+            </div>
+
+            <section class="panel approvals-panel">
+                <h2>Approval Requests</h2>
+                <div id="approvalList">
+                    <p class="muted">No approval data loaded.</p>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <script src="/dashboard/app.js"></script>
+</body>
+</html>

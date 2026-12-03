@@ -1,0 +1,271 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f3f5f9;
+    color: #202938;
+    font-family: Arial, sans-serif;
+}
+
+.topbar {
+    background: #172554;
+    color: white;
+    padding: 22px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topbar h1 {
+    margin: 0 0 5px;
+}
+
+.topbar p {
+    margin: 0;
+    color: #cbd5e1;
+}
+
+.status {
+    background: #475569;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.container {
+    max-width: 1450px;
+    margin: 30px auto;
+    padding: 0 22px;
+}
+
+.panel, .summary-card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 22px;
+}
+
+.login-panel {
+    max-width: 480px;
+    margin: 40px auto;
+}
+
+label {
+    display: block;
+    margin: 16px 0 7px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font: inherit;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: 0;
+    padding: 11px 16px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.secondary {
+    background: #475569;
+}
+
+.danger {
+    background: #dc2626;
+}
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.summary-card span {
+    display: block;
+    color: #64748b;
+}
+
+.summary-card strong {
+    display: block;
+    margin-top: 10px;
+    font-size: 30px;
+}
+
+.workspace {
+    display: grid;
+    grid-template-columns: 0.9fr 1.4fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ticket-list {
+    display: grid;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.ticket-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 14px;
+    cursor: pointer;
+}
+
+.ticket-card:hover, .ticket-card.selected {
+    border-color: #2563eb;
+    background: #eff6ff;
+}
+
+.ticket-card h3 {
+    margin: 0 0 7px;
+}
+
+.ticket-card p {
+    margin: 5px 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.detail-block {
+    border-bottom: 1px solid #e2e8f0;
+    padding: 14px 0;
+}
+
+.detail-block h3 {
+    margin-top: 0;
+}
+
+.draft {
+    white-space: pre-wrap;
+    background: #f8fafc;
+    padding: 14px;
+    border-radius: 8px;
+    line-height: 1.6;
+}
+
+.badge {
+    display: inline-block;
+    padding: 4px 9px;
+    border-radius: 15px;
+    background: #e2e8f0;
+    font-size: 12px;
+    margin: 3px;
+}
+
+.badge.high {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.badge.medium {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.badge.low {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.approvals-panel {
+    margin-top: 20px;
+}
+
+.approval-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 15px;
+    margin-top: 12px;
+}
+
+.approval-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.message {
+    color: #b91c1c;
+}
+
+.muted {
+    color: #64748b;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 850px) {
+    .workspace, .summary-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .topbar {
+        align-items: flex-start;
+        gap: 15px;
+        flex-direction: column;
+    }
+}
+
+/* Add breathing room between the API key field and Login button. */
+.login-panel form button {
+    margin-top: 12px;
+}
+
+/* Keep login status and logout action aligned in the header. */
+.topbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Ensure hidden controls remain hidden even with custom button styles. */
+[hidden] {
+    display: none !important;
+}
+
+/* Visually separate each knowledge-base citation. */
+.citation-card {
+    padding: 10px 12px;
+    margin: 8px 0;
+    border: 1px solid var(--border-color, #ddd);
+    border-radius: 8px;
+}
+
+.citation-card p {
+    margin: 4px 0;
+}
+.user-info {
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-top: 6px;
+}
+
+#loginForm input {
+    display: block;
+    width: 100%;
+    margin: 6px 0 14px;
+}

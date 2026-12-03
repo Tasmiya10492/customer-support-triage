@@ -1,0 +1,425 @@
+{
+  "evaluated_at": "2026-12-03T09:54:33.532293+00:00",
+  "model": "qwen3.5:2b",
+  "total_examples": 20,
+  "failed_examples": 0,
+  "summary": {
+    "intent": {
+      "correct": 20,
+      "total": 20,
+      "accuracy_percent": 100.0
+    },
+    "urgency": {
+      "correct": 20,
+      "total": 20,
+      "accuracy_percent": 100.0
+    },
+    "sentiment": {
+      "correct": 20,
+      "total": 20,
+      "accuracy_percent": 100.0
+    }
+  },
+  "results": [
+    {
+      "id": "GOLD001",
+      "message": "My order has not arrived and it is 10 days late. This is ridiculous!",
+      "expected": {
+        "intent": "delivery",
+        "urgency": "high",
+        "sentiment": "negative"
+      },
+      "actual": {
+        "intent": "delivery",
+        "urgency": "high",
+        "sentiment": "negative"
+      },
+      "correct": {
+        "intent": true,
+        "urgency": true,
+        "sentiment": true
+      },
+      "error": null
+    },
+    {
+      "id": "GOLD002",
+      "message": "Can you tell me how I can track my shipment?",
+      "expected": {
+        "intent": "delivery",
+        "urgency": "low",
+        "sentiment": "neutral"
+      },
+      "actual": {
+        "intent": "delivery",
+        "urgency": "low",
+        "sentiment": "neutral"
+      },
+      "correct": {
+        "intent": true,
+        "urgency": true,
+        "sentiment": true
+      },
+      "error": null
+    },
+    {
+      "id": "GOLD003",
+      "message": "I returned my order and want my money back immediately. I am very upset.",
+      "expected": {
+        "intent": "refund",
+        "urgency": "high",
+        "sentiment": "negative"
+      },
+      "actual": {
+        "intent": "refund",
+        "urgency": "high",
+        "sentiment": "negative"
+      },
+      "correct": {
+        "intent": true,
+        "urgency": true,
+        "sentiment": true
+      },
+      "error": null
+    },
+    {
+      "id": "GOLD004",
+      "message": "When will the refund for my returned order be credited?",
+      "expected": {
+        "intent": "refund",
+        "urgency": "medium",
+        "sentiment": "neutral"
+      },
+      "actual": {
+        "intent": "refund",
+        "urgency": "medium",
+        "sentiment": "neutral"
+      },
+      "correct": {
+        "intent": true,
+        "urgency": true,
+        "sentiment": true
+      },
+      "error": null
+    },
+    {
+      "id": "GOLD005",
+      "message": "I would like to return the shoes because they do not fit.",
+      "expected": {
+        "intent": "return",
+        "urgency": "low",
+        "sentiment": "neutral"
+      },
+      "actual": {
+        "intent": "return",
+        "urgency": "low",
+        "sentiment": "neutral"
+      },
+      "correct": {
+        "intent": true,
+        "urgency": true,
+        "sentiment": true
+      },
+      "error": null
+    },
+    {
+      "id": "GOLD006",
+      "message": "Please cancel my order before it is shipped.",
+      "expected": {
+        "intent": "cancellation",
+        "urgency": "medium",
+        "sentiment": "neutral"
+      },
+      "actual": {
+        "intent": "cancellation",
+        "urgency": "medium",
+        "sentiment": "neutral"
+      },
+      "correct": {
+        "intent": true,
+        "urgency": true,
+        "sentiment": true
+      },
+      "error": null
+    },
+    {
+      "id": "GOLD007",
+      "message": "I was charged twice for the same order. Please fix this immediately!",
+      "expected": {
+        "intent": "payment",
+        "urgency": "high",
+        "sentiment": "negative"
+      },
+      "actual": {
+        "intent": "payment",
+        "urgency": "high",
+        "sentiment": "negative"
+      },
+      "correct": {
+        "intent": true,
+        "urgency": true,
+        "sentiment": true
+      },
+      "error": null
+    },
+    {
+      "id": "GOLD008",
+      "message": "The product arrived broken and I need a replacement or refund.",
+      "expected": {
+        "intent": "damaged_item",
+        "urgency": "high",
+        "sentiment": "negative"
+      },
+      "actual": {
+        "intent": "damaged_item",
+        "urgency": "high",
+        "sentiment": "negative"
+      },
+      "correct": {
+        "intent": true,
+        "urgency": true,
+        "sentiment": true
+      },
+      "error": null
+    },
+    {
+      "id": "GOLD009",
+      "message": "I have contacted support three times and nobody has resolved my complaint. This is unacceptable.",
+      "expected": {
+        "intent": "complaint",
+        "urgency": "high",
+        "sentiment": "negative"
+      },
+      "actual": {
+        "intent": "complaint",
+        "urgency": "high",
+        "sentiment": "negative"
+      },
+      "correct": {
+        "intent": true,
+        "urgency": true,
+        "sentiment": true
+      },
+      "error": null
+    },
+    {
+      "id": "GOLD010",
+      "message": "Can you recommend a smartphone with a good camera?",
+      "expected": {
+        "intent": "other",
+        "urgency": "low",
+        "sentiment": "neutral"
+      },
+      "actual": {
+        "intent": "other",
+        "urgency": "low",
+        "sentiment": "neutral"
+      },
+      "correct": {
+        "intent": true,
+        "urgency": true,
+        "sentiment": true
+      },
+      "error": null
+    },
+    {
+      "id": "GOLD011",
+      "message": "The delivery driver marked my package delivered, but I never received it.",
+      "expected": {
+        "intent": "delivery",
+        "urgency": "high",
+        "sentiment": "negative"
+      },
+      "actual": {
+        "intent": "delivery",
+        "urgency": "high",
+        "sentiment": "negative"
+      },
+      "correct": {
+        "intent": true,
+        "urgency": true,
+        "sentiment": true
+      },
+      "error": null
+    },
+    {
+      "id": "GOLD012",
+      "message": "I received my refund. Thank you for helping me.",
+      "expected": {
+        "intent": "refund",
+        "urgency": "low",
+        "sentiment": "positive"
+      },
+      "actual": {
+        "intent": "refund",
+        "urgency": "low",
+        "sentiment": "positive"
+      },
+      "correct": {
+        "intent": true,
+        "urgency": true,
+        "sentiment": true
+      },
+      "error": null
+    },
+    {
+      "id": "GOLD013",
+      "message": "How do I arrange a return pickup for my order?",
+      "expected": {
+        "intent": "return",
+        "urgency": "low",
+        "sentiment": "neutral"
+      },
+      "actual": {
+        "intent": "return",
+        "urgency": "low",
+        "sentiment": "neutral"
+      },
+      "correct": {
+        "intent": true,
+        "urgency": true,
+        "sentiment": true
+      },
+      "error": null
+    },
+    {
+      "id": "GOLD014",
+      "message": "My payment failed, but the amount was deducted from my bank account.",
+      "expected": {
+        "intent": "payment",
+        "urgency": "high",
+        "sentiment": "negative"
+      },
+      "actual": {
+        "intent": "payment",
+        "urgency": "high",
+        "sentiment": "negative"
+      },
+      "correct": {
+        "intent": true,
+        "urgency": true,
+        "sentiment": true
+      },
+      "error": null
+    },
+    {
+      "id": "GOLD015",
+      "message": "The item I received has a crack on the side. What should I do?",
+      "expected": {
+        "intent": "damaged_item",
+        "urgency": "medium",
+        "sentiment": "negative"
+      },
+      "actual": {
+        "intent": "damaged_item",
+        "urgency": "medium",
+        "sentiment": "negative"
+      },
+      "correct": {
+        "intent": true,
+        "urgency": true,
+        "sentiment": true
+      },
+      "error": null
+    },
+    {
+      "id": "GOLD016",
+      "message": "Your support team keeps giving me different answers. I want this escalated to a manager.",
+      "expected": {
+        "intent": "complaint",
+        "urgency": "high",
+        "sentiment": "negative"
+      },
+      "actual": {
+        "intent": "complaint",
+        "urgency": "high",
+        "sentiment": "negative"
+      },
+      "correct": {
+        "intent": true,
+        "urgency": true,
+        "sentiment": true
+      },
+      "error": null
+    },
+    {
+      "id": "GOLD017",
+      "message": "I no longer need this order. Can you help me cancel it?",
+      "expected": {
+        "intent": "cancellation",
+        "urgency": "low",
+        "sentiment": "neutral"
+      },
+      "actual": {
+        "intent": "cancellation",
+        "urgency": "low",
+        "sentiment": "neutral"
+      },
+      "correct": {
+        "intent": true,
+        "urgency": true,
+        "sentiment": true
+      },
+      "error": null
+    },
+    {
+      "id": "GOLD018",
+      "message": "Where can I download the invoice for my purchase?",
+      "expected": {
+        "intent": "other",
+        "urgency": "low",
+        "sentiment": "neutral"
+      },
+      "actual": {
+        "intent": "other",
+        "urgency": "low",
+        "sentiment": "neutral"
+      },
+      "correct": {
+        "intent": true,
+        "urgency": true,
+        "sentiment": true
+      },
+      "error": null
+    },
+    {
+      "id": "GOLD019",
+      "message": "My refund is overdue and I urgently need the money. Nobody is responding.",
+      "expected": {
+        "intent": "refund",
+        "urgency": "high",
+        "sentiment": "negative"
+      },
+      "actual": {
+        "intent": "refund",
+        "urgency": "high",
+        "sentiment": "negative"
+      },
+      "correct": {
+        "intent": true,
+        "urgency": true,
+        "sentiment": true
+      },
+      "error": null
+    },
+    {
+      "id": "GOLD020",
+      "message": "The tracking page says my package is in transit. Is that normal?",
+      "expected": {
+        "intent": "delivery",
+        "urgency": "low",
+        "sentiment": "neutral"
+      },
+      "actual": {
+        "intent": "delivery",
+        "urgency": "low",
+        "sentiment": "neutral"
+      },
+      "correct": {
+        "intent": true,
+        "urgency": true,
+        "sentiment": true
+      },
+      "error": null
+    }
+  ]
+}
